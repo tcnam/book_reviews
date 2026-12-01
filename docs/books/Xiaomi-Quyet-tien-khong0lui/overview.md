@@ -93,3 +93,16 @@ Sau khi đã đứng vững số một tại thị trường nội địa Trung 
 - Điều tra chi phí thật sự của linh kiện được cung ứng để deal lại giá mua từ những linh kiện nhỏ nhất như những con ốc
 - Tiếp tục khẳng định vị thế dẫn dầu bằng Mi Mix - Chiếc điện thoại toàn màn hình đầu tiên của thế giới
 - Trước khi quyết định mở một cửa hàng vật lý thì phải có một buổi trình bày về vị trí, thiết kế của cửa hàng, hành trình của khách hàng sẽ được thiết kế ra sao, góc nhìn của khách hàng ở từng lộ trình sẽ như thế nào
+
+
+# Tiếp tục (25-Nov-2026):
+Chương 10: Hành trình lên sàn biến đổi khôn lường
+- Niêm yết trên sàn Hong Kong với cổ phiếu loại A rồi phát hành CDR ở Trung Quốc
+- Đặt ra quy tắc công ty để khi niêm yết trên sàn đảm bảo ``hướng đi của công ty không thay đổi:
+  - Đảm bảo tỉ suất lợi nhuận gộp thấp ở mảng phần cứng
+- Ngay sát thềm IPO thì dính chiến tranh thương mại Mỹ Trung, Xiaomi phải hạ định giá nhằm tạo dư địa tăng trưởng
+
+Chương 11: Thời đại mới, hannhf trình mới
+- Việc kinh doanh trên nhiều phân khúc sản phẩm khác nhau dẫn tới yêu cầu quản trị khác nhau từ chính sách bán hàng, chuỗi cung ứng, nên sau cùng thương hiệu xiaomi và redmi phải tách ra
+- Trước cơn sóng chuyển dịch từ 4G sang 5G, ban lãnh đạo xiaomi tập trung vào chiến lược 'không hàng tồn' với các sản phẩm 4G
+- Giá cổ phiếu giảm sau khi lên sàn, đòi hỏi 
