@@ -97,12 +97,11 @@ Sau khi đã đứng vững số một tại thị trường nội địa Trung 
 
 # Tiếp tục (25-Nov-2026):
 Chương 10: Hành trình lên sàn biến đổi khôn lường
-- Niêm yết trên sàn Hong Kong với cổ phiếu loại A rồi phát hành CDR ở Trung Quốc
-- Đặt ra quy tắc công ty để khi niêm yết trên sàn đảm bảo ``hướng đi của công ty không thay đổi:
-  - Đảm bảo tỉ suất lợi nhuận gộp thấp ở mảng phần cứng
-- Ngay sát thềm IPO thì dính chiến tranh thương mại Mỹ Trung, Xiaomi phải hạ định giá nhằm tạo dư địa tăng trưởng
-
-Chương 11: Thời đại mới, hannhf trình mới
-- Việc kinh doanh trên nhiều phân khúc sản phẩm khác nhau dẫn tới yêu cầu quản trị khác nhau từ chính sách bán hàng, chuỗi cung ứng, nên sau cùng thương hiệu xiaomi và redmi phải tách ra
+- Niêm yết trên sàn Hong Kong với cổ phiếu loại A (các nhà sáng lập nắm trong tay quyền biểu quyết cao hơn) rồi phát hành CDR (chứng chỉ lưu kí - đại diện cho cổ phiếu của một công ty nước ngoài) ở Trung Quốc, nhưng sau cùng CDR tại Trung Quốc không được do các rào cản pháp lý.
+- Đặt ra quy tắc công ty để khi niêm yết trên sàn đảm bảo hướng đi của công ty không thay đổi:
+  - Đảm bảo tỉ suất lợi nhuận gộp thấp ở mảng phần cứng, nếu mức lợi nhuận từ phần cứng cao hơn mức đã định thì công ty sẽ chủ động mở các đợt khuyến mãi để trả lại tiền cho người dùng
+  - Xiaomi sẽ kiếm lời ở những mảng khác
+- Ngay sát thềm IPO thì dính chiến tranh thương mại Mỹ Trung, Xiaomi phải hạ định giá nhằm tạo dư địa tăng trưởng, nhưng trong khoảng thời gian đầu cổ phiếu vẫn giảm
+- Việc kinh doanh trên nhiều phân khúc sản phẩm khác nhau dẫn tới yêu cầu quản trị khác nhau từ chính sách bán hàng, chuỗi cung ứng, nên sau cùng thương hiệu xiaomi và redmi phải tách ra. Xiaomi với dòng mi mix theo trường phái đổi mới, redmi thì giá thành tối ưu so với chất lượng
 - Trước cơn sóng chuyển dịch từ 4G sang 5G, ban lãnh đạo xiaomi tập trung vào chiến lược 'không hàng tồn' với các sản phẩm 4G
-- Giá cổ phiếu giảm sau khi lên sàn, đòi hỏi 
+- Định hướng của Xiaomi ở những năm tiếp theo là kéo cả ngành công nghiệp của Trung Quốc đi lên (những ngành chưa tạo ra thành quả ngay và cần rất nhiều vốn R&D như bán dẫn, màn hình, ...) bằng cách đầu tư vào các công ty này, cũng như chốt hợp đồng mua bán. 
