@@ -95,7 +95,7 @@ Sau khi đã đứng vững số một tại thị trường nội địa Trung 
 - Trước khi quyết định mở một cửa hàng vật lý thì phải có một buổi trình bày về vị trí, thiết kế của cửa hàng, hành trình của khách hàng sẽ được thiết kế ra sao, góc nhìn của khách hàng ở từng lộ trình sẽ như thế nào
 
 
-# Tiếp tục (25-Nov-2026):
+# Tiếp tục (2-Dec-2026):
 Chương 10: Hành trình lên sàn biến đổi khôn lường
 - Niêm yết trên sàn Hong Kong với cổ phiếu loại A (các nhà sáng lập nắm trong tay quyền biểu quyết cao hơn) rồi phát hành CDR (chứng chỉ lưu kí - đại diện cho cổ phiếu của một công ty nước ngoài) ở Trung Quốc, nhưng sau cùng CDR tại Trung Quốc không được do các rào cản pháp lý.
 - Đặt ra quy tắc công ty để khi niêm yết trên sàn đảm bảo hướng đi của công ty không thay đổi:
